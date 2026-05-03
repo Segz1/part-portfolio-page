@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="styles.css">
+        <link rel="stylesheet" href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+        <title>My Portfolio</title>
+    </head>
+    <body>
+        <!....................................header....................................>
+        <header class="header">
+            <a href="#"><img src="./IMAGES/logo.png" alt="logo"></a>
+            <div class="navMenu" id="navMenu">
+                <i class='bx bx-window-close' onclick="closeMenu()"></i> 
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <i class='bx bx-menu' onclick="openMenu()"></i>
+        </header>
+
+        <!................................sub-header session............................>
+        <section class="sub-header" id="sub-header">
+            <h1><span>My</span>Services</h1>
+        </section>
+
+         <!..................................services session.............................>
+        <section class="services" id="services">
+            <div class="text-title">
+                <h2>What i <span>Do?</span></h2>
+            </div>
+            <div class="services-content">
+                <div class="box">
+                    <div class="icons">
+                        <i class="bx bx-code"></i>
+                    </div>
+                    <h3>Frontend Development</h3>
+                    <p>As a passionate front-end developer, I build web pages using HTML, CSS, and JavaScript — the three core technologies of the web. 
+                        HTML provides the structure and meaning behind every page, ensuring content is organized, accessible, and search-engine friendly. 
+                        CSS brings that structure to life with responsive layouts, color, typography, and design, using modern tools like Flexbox and Grid to make sites look great on any screen. 
+                        JavaScript adds interactivity and behavior, powering everything from form validation and sliders to real-time updates without page reloads. By combining clean, semantic HTML, mobile-first CSS, and progressive JavaScript, I create fast, user-friendly websites that turn ideas into functional experiences. I’m always to assist and learn in my field, ready to explore new challenges and help bring your vision to life on the web.</p>
+                    <a href="#" class="btn">Start a project</a>
+                </div>
+                <div class="box">
+                    <div class="icons">
+                        <i class="bx bx-devices"></i>
+                    </div>
+                    <h3>UI/UX Design</h3>
+                    <p>I create designs using a user-centered UI/UX process that starts with understanding the problem. First, I research the users, their goals, and pain points to define what the design needs to solve. Then I sketch wireframes and user flows in Figma to map out structure and navigation before any color or styling. Once the foundation is clear, I design high-fidelity UI with consistent typography, color, and components, making sure every screen is intuitive and accessible on mobile and desktop. .</p>
+                    <a href="#" class="btn">Start a project</a>
+                </div>
+                <div class="box">
+                    <div class="icons">
+                        <i class="bx bx-pen"></i>
+                    </div>
+                    <h3>Graphics Design</h3>
+                    <p> I create visual designs that communicate ideas clearly and leave a lasting impression. Using CorelDRAW, MS Publisher, and Photoshop, I design logos, flyers, posters, banners, social media graphics, and print materials that balance creativity with purpose. My process starts with understanding the message and audience, then I focus on strong typography, color theory, layout, and visual hierarchy to make every design stand out. Whether it’s for print or digital, I pay attention to detail — from pixel-perfect alignment to print-ready files — so the final work is clean, professional, and effective.</p>
+                    <a href="#" class="btn">Start a project</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="others">
+            <div class="sub-text-title">
+                <h2><span>Other</span> Services</h2>
+            </div>
+            <div class="others-img">
+                <img src="./IMAGES/bg6b-image.png" alt="">
+                <span class="circle-spin"></span>
+            </div>
+            <div class="others-text">
+                <h3>Web Development <span>Training</span></h3>
+                <p>
+                    I'm a passionate front-end web developer skilled in HTML, CSS, and JavaScript. I love transforming ideas into clean, responsive, and user-friendly websites. 
+                    Always ready to explore new challenges and help bring your vision to life on the web. <br>
+                    And also sa Deskstop publisher, i create professional designs for print with CorelDRAW and MS Publisher. From pixels to paper, I focus on clarity, function, and clean visuals. 
+                    Always ready to explore new tools and help solve your design challenges.
+                </p>
+            </div>
+            <div>
+                <a href="#" class="btn">Enrol now</a>
+            </div>
+        </section>
+
+        <!..........................footer session.....................................>
+        <footer class="footer">
+            <div class="attribution">
+                <p>Design with <i class="bx bx-heart"></i>By Segun Ojoawo</p>
+            </div>
+            <div class="move-up">
+                <a href="#sub-header"><i class="bx bx-up-arrow-alt"></i></a>
+            </div>
+        </footer>
+
+        <!.................js for toggle menu...........................>
+        <script>
+            var navMenu = document.getElementById("navMenu");
+
+            function openMenu() {
+                navMenu.style.right = "0";
+            }
+
+            function closeMenu() {
+                navMenu.style.right = "-200px";
+            }
+        </script>
+
+    </body>
+</html>
